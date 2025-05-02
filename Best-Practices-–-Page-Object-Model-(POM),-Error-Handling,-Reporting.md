@@ -95,5 +95,3 @@ extent.flush();
 
 ## **Conclusion**
 Implementing **POM, error handling, and reporting** significantly **enhances automation reliability and efficiency**. Adopting these best practices ensures **scalable**, **maintainable**, and **robust test automation**.
-
-🔹 **Next Steps:** Integrate this framework into **GitHub CI/CD pipelines** for continuous automation.
