@@ -50,5 +50,4 @@ JMeter | Performance testing
  <strong>Seamless integration with CI/CD pipelines</strong><br/>
  <strong>Scalability for future automation needs</strong></p>
 <p></p>
-<p>Would you like me to refine or expand any sections before adding it to GitHub? 🚀</p>
-<!--EndFragment --></BODY></HTML>
+
